@@ -1,0 +1,11 @@
+build/
+*.o
+*.a
+*.so
+*.user
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+main_respaldo*.cpp
+CMakeLists_respaldo*
